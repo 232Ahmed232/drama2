@@ -44,10 +44,11 @@ function page() {
       <p className='w-3/4'>
         {objDrama?.plot}
       </p>
-      <h3><span className='font-bold'>Year: </span> {objDrama?.year}</h3>
+      <div className=' flex justify-around items-center my-2 border-4 rounded-4xl'>
+      <h3 className='mx-3'><span className='font-bold'>Year: </span> {objDrama?.year}</h3>
       {/* <h3><span>No of Episodes: </span> {objDrama?.NoofEpisodes}</h3> */}
-      <h3><span className='font-bold'>Channel : </span> {objDrama?.channel}</h3>
-      <h3><span className='font-bold'>No OF Episodes : </span> {objDrama?.NoofEpisodes}</h3>
+      <h3 className='mx-3'><span className='font-bold'>Channel : </span> {objDrama?.channel}</h3>
+      </div>
       <h3>
        <span className='font-bold'> Rating : </span> {objDrama?.averageRating}
 
